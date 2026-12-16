@@ -1,0 +1,672 @@
+/* CABECERA (Header) */
+/* Estilo de la barra principal JOSTYN */
+header {
+    background-color: #ffffff;
+    height: 80px;
+    /* Altura fija */
+    line-height: 80px;
+    /* Esto centra el texto verticalmente de forma fácil */
+    padding: 0 50px;
+    /* Espacio a los lados */
+    border-bottom: 1px solid #ddd;
+    /* Una línea gris en vez de sombras raras */
+}
+
+/* El logo a la izquierda JOSTYN */
+.contenedor-logo {
+    float: left;
+    width: 160px;
+    /* Ancho del logo */
+    height: 80px;
+    /* Alto igual al del header para centrar */
+    background-image: url('../imagenes/Sales.png');
+    background-size: contain;
+    /* Ajusta la imagen sin deformar */
+    background-repeat: no-repeat;
+    background-position: center left;
+}
+
+nav {
+    float: right;
+    /* Empuja todo el menú a la derecha */
+}
+
+nav ul li {
+    display: inline;
+    /* Hace que no salten de línea */
+    margin-left: 20px;
+    /* Espacio entre cada palabra */
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-family: Arial, sans-serif;
+    padding: 10px 15px;
+    /* Espacio alrededor del texto */
+}
+
+/* El recuadro azul de la página JOSTYN*/
+nav ul li a.activo {
+    background-color: #0176d3;
+    color: white;
+    border-radius: 5px;
+    /* Esquinas redondeadas básicas */
+}
+
+/*ESTILOS GENERALES JOSTYN*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+    /* Esto separa un poco las líneas para que se lea mejor */
+}
+
+/*SECCIÓN BIENVENIDA JOSTYN*/
+.bienvenida {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f9f9f9;
+}
+
+
+.bienvenida h1 {
+    font-size: 40px;
+    color: #032d60;
+}
+
+
+
+/* ÁREA DE TRABAJO GRUPAL */
+
+/*  SECCIONES DE AMIR (Centrado Clásico)  */
+.amir-section {
+
+    width: 80%;
+    /* Ocupa el 80% del ancho */
+    margin: auto;
+    /* AUTO a los lados centra el bloque entero */
+    text-align: center;
+    /* Centra el texto dentro */
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+    /* Una línea sutil para separar */
+
+    width: 80%;
+    /* Ocupa el 80% del ancho */
+    margin: 40px auto;
+    /* AUTO a los lados centra el bloque entero */
+    text-align: center;
+    /* Centra el texto dentro */
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+    /* Una línea sutil para separar */
+
+}
+
+.amir-text {
+    max-width: 550px;
+    /* Limita el ancho máximo del texto a 550px */
+}
+
+.amir-title {
+    color: #0176d3;
+    /* Color azul del título */
+    font-size: 32px;
+    /* Tamaño grande del texto */
+}
+
+.amir-description {
+    font-size: 18px;
+    /* Tamaño de texto medio */
+    margin-bottom: 30px;
+    /* Espacio debajo del elemento */
+}
+
+.amir-title {
+    color: #0176d3;
+    /*  mismo color azul */
+    font-size: 32px;
+    /*  mismo tamaño */
+}
+
+.amir-section-title {
+    font-size: 32px;
+    /* Título de sección grande */
+    margin-bottom: 20px;
+    /* Espacio inferior */
+    color: #0d2b52;
+    /* Azul más oscuro */
+}
+
+.amir-section-text {
+    font-size: 17px;
+    /* Texto ligeramente más pequeño */
+    line-height: 1.7;
+    /* Espaciado entre líneas (mejora lectura) */
+    margin-bottom: 20px;
+    /* Separación inferior */
+}
+
+.amir-grid {
+    display: grid;
+    /* Activa CSS Grid */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    /* Columnas adaptables según espacio */
+    gap: 25px;
+    /* Espacio entre elementos */
+}
+
+.amir-card {
+    display: inline-block;
+    /* Permite que se coloquen en línea */
+    width: 90%;
+    /* Ocupa casi todo el ancho disponible */
+    margin: 15px;
+    /* Espacio exterior */
+    padding: 20px;
+    /* Espacio interior */
+    border: 1px solid #ddd;
+    /* Borde gris claro */
+    border-radius: 8px;
+    /* Bordes redondeados */
+    vertical-align: top;
+    /* Alineación arriba */
+    text-align: left;
+    /* Texto alineado a la izquierda */
+    background-color: white;
+    /* Fondo blanco */
+}
+
+.amir-card-title {
+    margin-bottom: 10px;
+    /* Espacio debajo del título de la tarjeta */
+}
+
+
+.vitaliy-contenido {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.vitaliy-titulo {
+    font-size: 36px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.vitaliy-texto {
+    color: #555;
+    max-width: 600px;
+    margin: auto;
+}
+
+
+
+.vitaliy-seccion {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.vitaliy-subtitulo {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2563eb;
+}
+
+.vitaliy-texto-centro {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+
+
+.vitaliy-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    /* para que vaya no vaya todo en la misma linea para que se ponga debajo*/
+    gap: 20px;
+    justify-content: center;
+}
+
+.vitaliy-tarjeta {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 260px;
+    text-align: center;
+}
+
+.vitaliy-tarjeta-destacada {
+    background: #e8f2ff;
+    border: 2px solid #4da6ff;
+}
+
+.vitaliy-plan {
+    margin-top: 0;
+}
+
+.vitaliy-precio {
+    font-size: 26px;
+    font-weight: bold;
+    /* negrita*/
+    color: #2563eb;
+}
+
+.vitaliy-descripcion {
+    font-size: 14px;
+    color: #555;
+}
+
+.vitaliy-lista {
+    text-align: left;
+    margin-top: 15px;
+}
+
+/* Bboton */
+
+.vitaliy-boton {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #4da6ff;
+    color: white;
+    font-weight: bold;
+}
+
+.vitaliy-boton:hover {
+    background: #2563eb;
+}
+
+/* PIE DE PÁGINA */
+.pablo-body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+/* HEADER */
+.pablo-header {
+    background-color: #0a3d62;
+    color: white;
+    padding: 20px;
+}
+
+/* CONTENIDO */
+.pablo-contenido {
+    padding: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    /* centra la sección */
+}
+
+.pablo-subtitulo {
+    text-align: center;
+}
+
+.pablo-texto {
+    font-size: 18px;
+    margin: 5px auto;
+    /* centra los párrafos */
+    max-width: 800px;
+    text-align: center;
+}
+
+/* BOTÓN */
+.pablo-boton {
+    background-color: #0a3d62;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-size: 20px;
+    display: block;
+    margin: 30px auto;
+    /* centra el botón */
+}
+
+.pablo-boton:hover {
+    background-color: #3c6382;
+}
+
+/* FOOTER */
+.pablo-footer {
+    background-color: #0a3d62;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* REDES */
+.pablo-redes {
+    display: flex;
+    justify-content: center;
+    /* centra los iconos */
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.pablo-icono {
+    color: white;
+    font-size: 28px;
+    transition: 0.3s;
+}
+
+.pablo-icono:hover {
+    color: #367897;
+}
+
+.pablo-copy {
+    margin-top: 20px;
+}
+
+/* 
+   CONTENEDOR DEL LOGO
+ */
+
+.sergio-contenedor-logo {
+    text-align: center;
+    /* Centra horizontalmente el logo dentro del contenedor */
+    margin-bottom: 20px;
+    /* Añade espacio debajo del contenedor */
+}
+
+.sergio-logo-top {
+    max-width: 300px;
+    /* El logo no será más grande de 300px de ancho */
+    height: auto;
+    /* Mantiene la proporción original (no se deforma) */
+}
+
+
+/* 
+   TÍTULO DE LA PÁGINA
+ */
+
+.sergio-titulo-pagina {
+    text-align: center;
+    /* Centra el texto */
+    color: #002b5c;
+    /* Define un color azul oscuro */
+    font-size: 2.2rem;
+    /* Tamaño del texto (relativo al root) */
+    margin-top: 0;
+    /* Elimina el margen superior */
+    margin-bottom: 50px;
+    /* Añade espacio debajo del título */
+    font-weight: 800;
+    /* Hace el texto muy grueso (negrita fuerte) */
+}
+
+
+/* 
+   CONTENEDOR DE TARJETAS
+ */
+
+.sergio-grid-productos {
+    display: flex;
+    /* Activa Flexbox (sistema de diseño flexible) */
+    flex-wrap: wrap;
+    /* Permite que las tarjetas bajen a otra fila si no caben */
+    gap: 25px;
+    /* Espacio entre cada tarjeta */
+    justify-content: center;
+    /* Centra las tarjetas horizontalmente */
+    max-width: 1200px;
+    /* Limita el ancho máximo del contenedor */
+    margin: 0 auto;
+    /* Centra el contenedor en la página */
+}
+
+
+/* 
+   TARJETA
+ */
+
+.sergio-card {
+    background: #ffffff;
+    /* Fondo blanco */
+    border-radius: 15px;
+    /* Bordes redondeados */
+    width: 280px;
+    /* Ancho fijo de la tarjeta */
+    min-height: 320px;
+    /* Altura mínima (puede crecer si hay más contenido) */
+    padding: 30px;
+    /* Espacio interno entre borde y contenido */
+    position: relative;
+    /* Permite posicionar elementos internos con absolute */
+    display: flex;
+    /* Activa Flexbox dentro de la tarjeta */
+    flex-direction: column;
+    /* Coloca los elementos en vertical */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    /* Sombra suave para efecto de elevación */
+    transition: all 0.3s ease;
+    /* Hace que los cambios sean animados y suaves */
+    overflow: hidden;
+    /* Oculta cualquier contenido que sobresalga */
+}
+
+/* Efecto al pasar el ratón */
+.sergio-card:hover {
+    transform: translateY(-10px);
+    /* Mueve la tarjeta hacia arriba (efecto flotante) */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    /* Aumenta la sombra para dar profundidad */
+}
+
+
+/* 
+   CONTENIDO DE TARJETA
+ */
+
+.sergio-card-titulo {
+    color: #003366;
+    /* Color azul oscuro */
+    font-size: 1.35rem;
+    /* Tamaño del texto */
+    font-weight: bold;
+    /* Aplica negrita */
+    margin-bottom: 15px;
+    /* Espacio debajo del título */
+    line-height: 1.2;
+    /* Controla la altura entre líneas */
+}
+
+.sergio-card-texto {
+    color: #555;
+    /* Color gris (más suave que negro) */
+    font-size: 0.95rem;
+    /* Tamaño más pequeño */
+    line-height: 1.6;
+    /* Mejora la legibilidad del texto */
+    margin-bottom: 25px;
+    /* Espacio debajo del texto */
+}
+
+.sergio-card-link {
+    margin-top: auto;
+    /* Empuja el enlace al fondo de la tarjeta */
+    color: #0056b3;
+    /* Color azul */
+    text-decoration: underline;
+    /* Subraya el enlace */
+    font-weight: 600;
+    /* Semi-negrita */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    cursor: pointer;
+    /* Cambia el cursor a forma de mano */
+    z-index: 2;
+    /* Hace que el enlace esté por encima de otros elementos */
+}
+
+
+/* 
+   DECORACIÓN
+ */
+
+.sergio-card-bg-decor {
+    position: absolute;
+    /* Posicionamiento libre dentro de la tarjeta */
+    bottom: -20px;
+    /* Se sale un poco por la parte inferior */
+    right: -20px;
+    /* Se sale un poco por la derecha */
+    width: 120px;
+    /* Ancho del elemento decorativo */
+    height: 120px;
+    /* Alto del elemento */
+    background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+    /* Degradado morado */
+    border-radius: 40% 0 0 0;
+    /* Forma curva personalizada */
+    z-index: 1;
+    /* Se coloca detrás del contenido principal */
+}
+
+
+/* 
+   ICONO
+ */
+
+.sergio-card-icon-box {
+    position: absolute;
+    /* Posición dentro de la tarjeta */
+    bottom: 30px;
+    /* Separación desde abajo */
+    right: 30px;
+    /* Separación desde la derecha */
+    background: white;
+    /* Fondo blanco */
+    width: 45px;
+    /* Ancho del círculo */
+    height: 45px;
+    /* Alto del círculo */
+    border-radius: 50%;
+    /* Convierte el cuadrado en círculo */
+    display: flex;
+    /* Activa Flexbox */
+    align-items: center;
+    /* Centra verticalmente el icono */
+    justify-content: center;
+    /* Centra horizontalmente el icono */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* Sombra suave */
+    z-index: 3;
+    /* Se coloca por encima de todo */
+    font-size: 1.2rem;
+    /* Tamaño del icono */
+}
+
+
+.javier-container {
+    display: flexbox;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+}
+
+.javier-form-section,
+.javier-info-card {
+    background: white;
+    padding: 70px;
+    border-radius: 1px;
+    box-shadow: 0 2px 4px rgba(62, 62, 241, 0.1);
+}
+
+.javier-form-section h2 {
+    margin-top: 0;
+}
+
+.javier-form input,
+.javier-form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid var(0, 0, 0, 0.1);
+    border-radius: 2px;
+    box-sizing: border-box;
+}
+
+.javier-row {
+    display: flex;
+    gap: 15px;
+}
+
+.javier-checkbox-group {
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+
+.javier-btn-submit {
+    width: 100%;
+    background-color: var(--btn-blue);
+    color: rgb(0, 0, 0);
+    background-color: #367897;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.javier-info-card h3 {
+    color: #080707;
+}
+
+.javier-phone {
+    font-size: 22px;
+    font-weight: bold;
+    color: #080707;
+    margin: 10px 0;
+}
+
+.javier-info-card a {
+    display: block;
+    color: var(--btn-blue);
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .javier-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Ajuste para que las tarjetas se vean bien en móviles */
+@media (max-width: 768px) {
+
+    .sergio-grid-productos,
+    .vitaliy-tarjetas {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .sergio-card,
+    .vitaliy-tarjeta {
+        width: 90%;
+        /* Ocupan casi todo el ancho en el móvil */
+    }
+}
